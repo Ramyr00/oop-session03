@@ -1,0 +1,29 @@
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\bin\Debug\net9.0\OOPSession2Assingment.exe
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\bin\Debug\net9.0\OOPSession2Assingment.deps.json
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\bin\Debug\net9.0\OOPSession2Assingment.runtimeconfig.json
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\bin\Debug\net9.0\OOPSession2Assingment.dll
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\bin\Debug\net9.0\OOPSession2Assingment.pdb
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.GeneratedMSBuildEditorConfig.editorconfig
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.AssemblyInfoInputs.cache
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.AssemblyInfo.cs
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.csproj.CoreCompileInputs.cache
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.dll
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\obj\Debug\net9.0\refint\OOPSession2Assingment.dll
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.pdb
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.genruntimeconfig.cache
+E:\route course\OOPSession2Assingment\OOPSession2Assingment\obj\Debug\net9.0\ref\OOPSession2Assingment.dll
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\bin\Debug\net9.0\OOPSession2Assingment.exe
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\bin\Debug\net9.0\OOPSession2Assingment.deps.json
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\bin\Debug\net9.0\OOPSession2Assingment.runtimeconfig.json
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\bin\Debug\net9.0\OOPSession2Assingment.dll
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\bin\Debug\net9.0\OOPSession2Assingment.pdb
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.AssemblyInfoInputs.cache
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.AssemblyInfo.cs
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.csproj.CoreCompileInputs.cache
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.sourcelink.json
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.dll
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\obj\Debug\net9.0\refint\OOPSession2Assingment.dll
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.pdb
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\obj\Debug\net9.0\OOPSession2Assingment.genruntimeconfig.cache
+C:\Users\ramyr\Source\Repos\oop-session02\OOPSession2Assingment\obj\Debug\net9.0\ref\OOPSession2Assingment.dll
